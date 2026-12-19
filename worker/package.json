@@ -11,6 +11,6 @@
 		"@types/node": "26.6.12",
 		"tsx": "4.23.16",
 		"typescript": "7.0.2",
-		"wrangler": "4.173.1"
+		"wrangler": "4.176.0"
 	}
 }
